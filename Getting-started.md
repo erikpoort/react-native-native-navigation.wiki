@@ -10,6 +10,7 @@ Because the library contains native code, you have to link it:
 ## Android
 For Android, you need to follow two minor steps before you can get started:
 1. Go to your project root /android/app/build.gradle and update the following values:  
+minSdkVersion 17  
 compileSdkVersion 24  
 buildToolsVersion "24.0.3"  
 compile "com.android.support:appcompat-v7:24.2.1"  
